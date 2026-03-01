@@ -1,0 +1,14 @@
+﻿{
+    "activePresetFile":  "default.json",
+    "apiUrl":  "",
+    "modelName":  "",
+    "endpoints":  [
+
+                  ],
+    "activePersonaId":  "",
+    "apiKey":  "",
+    "activeCharacterId":  "",
+    "activeEndpointId":  "",
+    "port":  4342,
+    "sdApiUrl":  "http://127.0.0.1:7860"
+}

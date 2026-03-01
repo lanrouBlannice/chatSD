@@ -1,0 +1,729 @@
+/* === openclaw-chatSD v3 — Themes === */
+
+/* ── Glassmorphism (毛玻璃) ── */
+/* 核心：磨砂玻璃质感，像透过结霜窗户看世界 */
+/* 色调：紫蓝色系 #818cf8，高 blur(30px+)，厚重阴影，低透明度 */
+[data-theme="glassmorphism"] {
+  --bg-primary: #0a0d1a;
+  --bg-secondary: rgba(14,18,32,0.75);
+  --bg-tertiary: rgba(22,28,48,0.65);
+  --bg-elevated: rgba(32,40,64,0.65);
+  --surface-ai: rgba(255,255,255,0.035);
+  --surface-user: rgba(129,140,248,0.08);
+  --surface-hover: rgba(255,255,255,0.05);
+  --text-primary: #e4eaff;
+  --text-secondary: #8e98b8;
+  --text-muted: #4e5674;
+  --text-accent: #818cf8;
+  --border: rgba(255,255,255,0.1);
+  --accent-blue: #818cf8;
+  --accent-purple: #c084fc;
+  --accent-green: #34d399;
+  --shadow-sm: 0 2px 6px rgba(0,0,0,0.3);
+  --shadow-md: 0 6px 24px rgba(0,0,0,0.35);
+  --shadow-lg: 0 12px 48px rgba(0,0,0,0.45);
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+}
+[data-theme="glassmorphism"] body,
+[data-theme="glassmorphism"] {
+  background: linear-gradient(140deg, #0a0d1a 0%, #12162e 35%, #1a1248 70%, #0e0a20 100%);
+}
+[data-theme="glassmorphism"] .sidebar {
+  background: rgba(14,18,32,0.45);
+  backdrop-filter: blur(32px) saturate(1.4); -webkit-backdrop-filter: blur(32px) saturate(1.4);
+  border-right: 1px solid rgba(255,255,255,0.07);
+}
+[data-theme="glassmorphism"] .chat-header {
+  background: rgba(14,18,32,0.35);
+  backdrop-filter: blur(32px) saturate(1.4); -webkit-backdrop-filter: blur(32px) saturate(1.4);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+[data-theme="glassmorphism"] .message-ai .msg-bubble {
+  background: rgba(255,255,255,0.035);
+  backdrop-filter: blur(30px) saturate(1.5); -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.4),
+    0 2px 8px rgba(0,0,0,0.25),
+    inset 0 0 0 0.5px rgba(255,255,255,0.05);
+}
+[data-theme="glassmorphism"] .message-user .msg-bubble {
+  background: rgba(129,140,248,0.07);
+  backdrop-filter: blur(30px) saturate(1.5); -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  border: 1px solid rgba(129,140,248,0.15);
+  border-radius: 16px;
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.4),
+    0 2px 8px rgba(129,140,248,0.06),
+    inset 0 0 0 0.5px rgba(129,140,248,0.05);
+}
+[data-theme="glassmorphism"] .sd-card {
+  background: rgba(22,28,48,0.4);
+  backdrop-filter: blur(30px) saturate(1.5); -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.35),
+    0 2px 8px rgba(0,0,0,0.2);
+}
+[data-theme="glassmorphism"] .input-area {
+  background: rgba(14,18,32,0.35);
+  backdrop-filter: blur(32px) saturate(1.4); -webkit-backdrop-filter: blur(32px) saturate(1.4);
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+[data-theme="glassmorphism"] .input-row {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+[data-theme="glassmorphism"] .input-row:focus-within {
+  border-color: rgba(129,140,248,0.3);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2), 0 0 0 3px rgba(129,140,248,0.06);
+}
+[data-theme="glassmorphism"] .settings-group {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(30px) saturate(1.5); -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.3),
+    0 2px 8px rgba(0,0,0,0.15);
+}
+[data-theme="glassmorphism"] .modal-content {
+  background: rgba(14,18,32,0.75);
+  backdrop-filter: blur(36px) saturate(1.5); -webkit-backdrop-filter: blur(36px) saturate(1.5);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  box-shadow:
+    0 16px 64px rgba(0,0,0,0.5),
+    0 4px 16px rgba(0,0,0,0.3);
+}
+[data-theme="glassmorphism"] .conv-item {
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+[data-theme="glassmorphism"] .conv-item:hover,
+[data-theme="glassmorphism"] .conv-item.active {
+  background: rgba(129,140,248,0.06);
+  border-color: rgba(129,140,248,0.1);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+}
+[data-theme="glassmorphism"] .nav-item {
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+[data-theme="glassmorphism"] .nav-item:hover,
+[data-theme="glassmorphism"] .nav-item.active {
+  background: rgba(129,140,248,0.08);
+  border-color: rgba(129,140,248,0.12);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+}
+[data-theme="glassmorphism"] .main {
+  background: transparent;
+}
+[data-theme="glassmorphism"] .messages-wrapper::before {
+  background: linear-gradient(135deg,
+    rgba(129,140,248,0.05) 0%, rgba(192,132,252,0.05) 50%,
+    rgba(52,211,153,0.02) 100%);
+}
+[data-theme="glassmorphism"] .send-btn {
+  background: var(--accent-blue);
+  box-shadow: 0 4px 16px rgba(129,140,248,0.2);
+  border-radius: 12px;
+}
+[data-theme="glassmorphism"] .send-btn:hover:not(:disabled) {
+  box-shadow: 0 4px 20px rgba(129,140,248,0.3);
+}
+[data-theme="glassmorphism"] .new-chat-btn {
+  border-radius: 12px;
+  border: 1px solid rgba(129,140,248,0.15);
+  background: rgba(129,140,248,0.06);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+}
+[data-theme="glassmorphism"] .sd-status-dot.online {
+  background: var(--accent-green);
+  box-shadow: 0 0 8px rgba(52,211,153,0.5);
+}
+
+/* ── Liquid Glass (液态玻璃) ── */
+/* 核心：iOS 26 Liquid Glass — 极高透明度，像水滴凝结在屏幕上 */
+/* 能透过元素看到背景，边缘高光模拟表面张力，圆润饱满 */
+[data-theme="liquid-glass"] {
+  --bg-primary: #060e1a;
+  --bg-secondary: rgba(8,16,32,0.25);
+  --bg-tertiary: rgba(12,24,44,0.2);
+  --bg-elevated: rgba(16,32,56,0.2);
+  --surface-ai: rgba(255,255,255,0.04);
+  --surface-user: rgba(34,211,238,0.04);
+  --surface-hover: rgba(255,255,255,0.03);
+  --text-primary: #d8f2ff;
+  --text-secondary: #7ec0e0;
+  --text-muted: #3d6888;
+  --text-accent: #22d3ee;
+  --border: rgba(255,255,255,0.08);
+  --accent-blue: #22d3ee;
+  --accent-purple: #818cf8;
+  --accent-green: #2dd4bf;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.2);
+  --shadow-md: 0 6px 24px rgba(0,0,0,0.15);
+  --shadow-lg: 0 12px 48px rgba(0,0,0,0.2);
+  --radius-sm: 16px;
+  --radius-md: 20px;
+  --radius-lg: 26px;
+}
+[data-theme="liquid-glass"] body,
+[data-theme="liquid-glass"] {
+  background:
+    radial-gradient(ellipse at 25% 75%, rgba(34,211,238,0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 75% 25%, rgba(129,140,248,0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(45,212,191,0.03) 0%, transparent 60%),
+    linear-gradient(160deg, #060e1a 0%, #0c1e38 40%, #081828 100%);
+}
+[data-theme="liquid-glass"] .sidebar {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(40px) saturate(1.4); -webkit-backdrop-filter: blur(40px) saturate(1.4);
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+[data-theme="liquid-glass"] .chat-header {
+  background: rgba(255,255,255,0.025);
+  backdrop-filter: blur(40px) saturate(1.4); -webkit-backdrop-filter: blur(40px) saturate(1.4);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+[data-theme="liquid-glass"] .message-ai .msg-bubble {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(40px) saturate(1.3); -webkit-backdrop-filter: blur(40px) saturate(1.3);
+  border-radius: 24px;
+  border-top: 1.5px solid rgba(255,255,255,0.3);
+  border-left: 1px solid rgba(255,255,255,0.15);
+  border-right: 1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.15),
+    inset 0 1px 0 rgba(255,255,255,0.12),
+    0 0 0 0.5px rgba(255,255,255,0.06),
+    -4px 0 16px rgba(34,211,238,0.03),
+    4px 0 16px rgba(129,140,248,0.03);
+}
+[data-theme="liquid-glass"] .message-user .msg-bubble {
+  background: rgba(34,211,238,0.04);
+  backdrop-filter: blur(40px) saturate(1.3); -webkit-backdrop-filter: blur(40px) saturate(1.3);
+  border-radius: 24px;
+  border-top: 1.5px solid rgba(255,255,255,0.25);
+  border-left: 1px solid rgba(255,255,255,0.12);
+  border-right: 1px solid rgba(34,211,238,0.06);
+  border-bottom: 1px solid rgba(34,211,238,0.02);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.15),
+    inset 0 1px 0 rgba(255,255,255,0.1),
+    0 0 0 0.5px rgba(34,211,238,0.06),
+    -4px 0 16px rgba(34,211,238,0.04),
+    4px 0 16px rgba(129,140,248,0.04);
+}
+[data-theme="liquid-glass"] .sd-card {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(32px) saturate(1.3); -webkit-backdrop-filter: blur(32px) saturate(1.3);
+  border-radius: 22px;
+  border-top: 1.5px solid rgba(255,255,255,0.2);
+  border-left: 1px solid rgba(255,255,255,0.1);
+  border-right: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255,255,255,0.01);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.12),
+    inset 0 1px 0 rgba(255,255,255,0.08);
+}
+[data-theme="liquid-glass"] .input-area {
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(40px) saturate(1.4); -webkit-backdrop-filter: blur(40px) saturate(1.4);
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+[data-theme="liquid-glass"] .input-row {
+  background: rgba(255,255,255,0.03);
+  border-radius: 22px;
+  border-top: 1.5px solid rgba(255,255,255,0.2);
+  border-left: 1px solid rgba(255,255,255,0.1);
+  border-right: 1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+  box-shadow:
+    0 4px 16px rgba(0,0,0,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+}
+[data-theme="liquid-glass"] .input-row:focus-within {
+  border-top-color: rgba(34,211,238,0.4);
+  border-left-color: rgba(34,211,238,0.25);
+  box-shadow:
+    0 4px 16px rgba(0,0,0,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.06),
+    0 0 0 3px rgba(34,211,238,0.06),
+    0 0 24px rgba(34,211,238,0.04);
+}
+[data-theme="liquid-glass"] .settings-group {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(32px) saturate(1.3); -webkit-backdrop-filter: blur(32px) saturate(1.3);
+  border-radius: 22px;
+  border-top: 1.5px solid rgba(255,255,255,0.18);
+  border-left: 1px solid rgba(255,255,255,0.08);
+  border-right: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255,255,255,0.01);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+}
+[data-theme="liquid-glass"] .modal-content {
+  background: rgba(12,24,44,0.4);
+  backdrop-filter: blur(48px) saturate(1.5); -webkit-backdrop-filter: blur(48px) saturate(1.5);
+  border-radius: 26px;
+  border-top: 1.5px solid rgba(255,255,255,0.25);
+  border-left: 1px solid rgba(255,255,255,0.12);
+  border-right: 1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+  box-shadow:
+    0 16px 64px rgba(0,0,0,0.25),
+    inset 0 1px 0 rgba(255,255,255,0.1),
+    -4px 0 20px rgba(34,211,238,0.03),
+    4px 0 20px rgba(129,140,248,0.03);
+}
+[data-theme="liquid-glass"] .conv-item {
+  border-radius: 16px;
+  border: 1px solid transparent;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+[data-theme="liquid-glass"] .conv-item:hover,
+[data-theme="liquid-glass"] .conv-item.active {
+  background: rgba(255,255,255,0.04);
+  border-top: 1px solid rgba(255,255,255,0.12);
+  border-left: 1px solid rgba(255,255,255,0.06);
+  border-right: 1px solid rgba(255,255,255,0.02);
+  border-bottom: 1px solid rgba(255,255,255,0.01);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.04);
+}
+[data-theme="liquid-glass"] .nav-item {
+  border-radius: 16px;
+  border: 1px solid transparent;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+[data-theme="liquid-glass"] .nav-item:hover,
+[data-theme="liquid-glass"] .nav-item.active {
+  background: rgba(34,211,238,0.05);
+  border-top: 1px solid rgba(255,255,255,0.12);
+  border-left: 1px solid rgba(255,255,255,0.06);
+  border-right: 1px solid rgba(255,255,255,0.02);
+  border-bottom: 1px solid rgba(255,255,255,0.01);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.04);
+}
+[data-theme="liquid-glass"] .main {
+  background: transparent;
+}
+[data-theme="liquid-glass"] .messages-wrapper::before {
+  background:
+    radial-gradient(ellipse at 30% 70%, rgba(34,211,238,0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 30%, rgba(129,140,248,0.03) 0%, transparent 50%);
+}
+[data-theme="liquid-glass"] .send-btn {
+  background: rgba(34,211,238,0.8);
+  border-radius: 16px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  box-shadow:
+    0 4px 16px rgba(34,211,238,0.2),
+    inset 0 1px 0 rgba(255,255,255,0.2);
+}
+[data-theme="liquid-glass"] .send-btn:hover:not(:disabled) {
+  background: rgba(34,211,238,0.9);
+  box-shadow:
+    0 4px 24px rgba(34,211,238,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.25);
+  transform: scale(1.04);
+}
+[data-theme="liquid-glass"] .new-chat-btn {
+  border-radius: 16px;
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.15);
+  border-left: 1px solid rgba(255,255,255,0.08);
+  border-right: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255,255,255,0.01);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+[data-theme="liquid-glass"] .sd-status-dot.online {
+  background: var(--accent-green);
+  box-shadow: 0 0 8px rgba(45,212,191,0.5), 0 0 20px rgba(45,212,191,0.15);
+}
+/* 液态玻璃弹性消息动画覆盖 */
+[data-theme="liquid-glass"] .message {
+  animation: liquid-msg-in 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* ── Fur Pattern (虎皮斑纹) ── */
+[data-theme="fur-pattern"] {
+  --bg-primary: #1c1208;
+  --bg-secondary: #261a0c;
+  --bg-tertiary: #332210;
+  --bg-elevated: #3d2a14;
+  --surface-ai: #2e1e0e;
+  --surface-user: #3a2510;
+  --surface-hover: rgba(245,158,11,0.06);
+  --text-primary: #f5e6cc;
+  --text-secondary: #c4a87a;
+  --text-muted: #8a6e48;
+  --text-accent: #f59e0b;
+  --border: rgba(200,150,80,0.18);
+  --accent-blue: #f59e0b;
+  --accent-purple: #d97706;
+  --accent-green: #84cc16;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 14px rgba(0,0,0,0.45);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+}
+[data-theme="fur-pattern"] body,
+[data-theme="fur-pattern"] {
+  background: #1c1208;
+}
+[data-theme="fur-pattern"] .sidebar {
+  background: #221608;
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0px, transparent 18px,
+      rgba(0,0,0,0.1) 18px, rgba(0,0,0,0.1) 20px,
+      transparent 20px, transparent 40px,
+      rgba(0,0,0,0.06) 40px, rgba(0,0,0,0.06) 42px
+    ),
+    repeating-linear-gradient(
+      -50deg,
+      transparent 0px, transparent 30px,
+      rgba(0,0,0,0.05) 30px, rgba(0,0,0,0.05) 33px
+    );
+  border-right-color: rgba(200,150,80,0.12);
+}
+[data-theme="fur-pattern"] .message-ai .msg-bubble {
+  background-color: #c87e20;
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0px, transparent 12px,
+      rgba(0,0,0,0.18) 12px, rgba(0,0,0,0.18) 14px,
+      transparent 14px, transparent 28px,
+      rgba(0,0,0,0.12) 28px, rgba(0,0,0,0.12) 30px
+    ),
+    repeating-linear-gradient(
+      -50deg,
+      transparent 0px, transparent 20px,
+      rgba(0,0,0,0.09) 20px, rgba(0,0,0,0.09) 23px
+    );
+  color: #1c1208;
+  border: 1px solid rgba(200,150,80,0.25);
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+[data-theme="fur-pattern"] .message-user .msg-bubble {
+  background-color: #8b5a1b;
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0px, transparent 12px,
+      rgba(0,0,0,0.15) 12px, rgba(0,0,0,0.15) 14px,
+      transparent 14px, transparent 28px,
+      rgba(0,0,0,0.1) 28px, rgba(0,0,0,0.1) 30px
+    ),
+    repeating-linear-gradient(
+      -50deg,
+      transparent 0px, transparent 20px,
+      rgba(0,0,0,0.08) 20px, rgba(0,0,0,0.08) 23px
+    );
+  color: #f5e6cc;
+  border: 1px solid rgba(245,158,11,0.2);
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+[data-theme="fur-pattern"] .sd-card {
+  background: #332210;
+  border-color: rgba(200,150,80,0.18);
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .chat-header {
+  background: rgba(28,18,8,0.92);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+[data-theme="fur-pattern"] .input-area {
+  background: rgba(28,18,8,0.92);
+}
+[data-theme="fur-pattern"] .input-row {
+  background-color: #2e1e0e;
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0px, transparent 12px,
+      rgba(0,0,0,0.08) 12px, rgba(0,0,0,0.08) 14px,
+      transparent 14px, transparent 28px,
+      rgba(0,0,0,0.05) 28px, rgba(0,0,0,0.05) 30px
+    );
+  border-color: rgba(200,150,80,0.18);
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .input-row:focus-within {
+  border-color: rgba(245,158,11,0.4);
+  box-shadow: 0 0 0 3px rgba(245,158,11,0.08);
+}
+[data-theme="fur-pattern"] .settings-group {
+  background: #261a0c;
+  border-color: rgba(200,150,80,0.15);
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .send-btn {
+  background: #f59e0b;
+  color: #1c1208;
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .send-btn:hover:not(:disabled) {
+  background: #d97706;
+}
+[data-theme="fur-pattern"] .new-conv-btn,
+[data-theme="fur-pattern"] .nav-item.active {
+  background: rgba(245,158,11,0.1);
+  border-color: rgba(245,158,11,0.25);
+  color: #f59e0b;
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .main {
+  background: #1c1208;
+}
+[data-theme="fur-pattern"] .messages-wrapper::before {
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0px, transparent 24px,
+      rgba(0,0,0,0.03) 24px, rgba(0,0,0,0.03) 26px,
+      transparent 26px, transparent 50px,
+      rgba(0,0,0,0.02) 50px, rgba(0,0,0,0.02) 52px
+    ),
+    repeating-linear-gradient(
+      -50deg,
+      transparent 0px, transparent 40px,
+      rgba(0,0,0,0.02) 40px, rgba(0,0,0,0.02) 43px
+    );
+  animation: none;
+}
+[data-theme="fur-pattern"] .sd-status-dot.online {
+  background: var(--accent-green);
+  box-shadow: 0 0 6px rgba(132,204,22,0.4);
+}
+[data-theme="fur-pattern"] .modal-content {
+  background: #261a0c;
+  border-color: rgba(200,150,80,0.18);
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .conv-item {
+  border-radius: 14px;
+}
+[data-theme="fur-pattern"] .conv-item:hover,
+[data-theme="fur-pattern"] .conv-item.active {
+  background: rgba(245,158,11,0.08);
+}
+
+/* ── Stripe Grid (作业本纸张) ── */
+[data-theme="stripe-grid"] {
+  --bg-primary: #f5f0e0;
+  --bg-secondary: #ede8d6;
+  --bg-tertiary: #e6e0cc;
+  --bg-elevated: #faf6ea;
+  --surface-ai: #faf8f0;
+  --surface-user: #f0ecdc;
+  --surface-hover: rgba(37,99,235,0.06);
+  --text-primary: #2c2c2c;
+  --text-secondary: #555555;
+  --text-muted: #888888;
+  --text-accent: #2563eb;
+  --border: rgba(0,0,0,0.1);
+  --accent-blue: #2563eb;
+  --accent-purple: #7c3aed;
+  --accent-green: #16a34a;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+[data-theme="stripe-grid"] body,
+[data-theme="stripe-grid"] {
+  background: #f5f0e0;
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .sidebar {
+  background: #ede8d6;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px, transparent 23px,
+      rgba(100,140,200,0.2) 23px, rgba(100,140,200,0.2) 24px
+    );
+  border-right: 1px solid rgba(0,0,0,0.1);
+}
+[data-theme="stripe-grid"] .sidebar-title,
+[data-theme="stripe-grid"] .sidebar-header,
+[data-theme="stripe-grid"] .nav-item,
+[data-theme="stripe-grid"] .conv-item,
+[data-theme="stripe-grid"] .sd-status-label,
+[data-theme="stripe-grid"] .sd-status-text {
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .message-ai .msg-bubble {
+  background-color: #faf8f0;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px, transparent 23px,
+      rgba(100,140,200,0.18) 23px, rgba(100,140,200,0.18) 24px
+    );
+  border: 1px solid rgba(0,0,0,0.08);
+  border-left: 3px solid rgba(220,60,60,0.35);
+  color: #2c2c2c;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+[data-theme="stripe-grid"] .message-user .msg-bubble {
+  background-color: #f0ecdc;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px, transparent 23px,
+      rgba(100,140,200,0.15) 23px, rgba(100,140,200,0.15) 24px
+    );
+  border: 1px solid rgba(37,99,235,0.15);
+  border-left: 3px solid rgba(220,60,60,0.35);
+  color: #2c2c2c;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+[data-theme="stripe-grid"] .sd-card {
+  background: #faf6ea;
+  border-color: rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
+[data-theme="stripe-grid"] .chat-header {
+  background: rgba(245,240,224,0.95);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  color: #2c2c2c;
+  border-bottom: 1px solid rgba(100,140,200,0.2);
+}
+[data-theme="stripe-grid"] .header-title {
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .input-area {
+  background: rgba(245,240,224,0.95);
+}
+[data-theme="stripe-grid"] .input-row {
+  background-color: #faf8f0;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px, transparent 23px,
+      rgba(100,140,200,0.12) 23px, rgba(100,140,200,0.12) 24px
+    );
+  border: 1px solid rgba(0,0,0,0.12);
+  border-left: 3px solid rgba(220,60,60,0.3);
+  border-radius: 4px;
+}
+[data-theme="stripe-grid"] .input-row:focus-within {
+  border-color: rgba(37,99,235,0.35);
+  border-left: 3px solid rgba(220,60,60,0.5);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.08);
+}
+[data-theme="stripe-grid"] .message-input {
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .message-input::placeholder {
+  color: #999;
+}
+[data-theme="stripe-grid"] .settings-group {
+  background: #faf6ea;
+  border-color: rgba(0,0,0,0.08);
+  border-radius: 4px;
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .settings-label,
+[data-theme="stripe-grid"] .settings-title {
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .send-btn {
+  background: #2563eb;
+  color: #fff;
+  border-radius: 4px;
+}
+[data-theme="stripe-grid"] .send-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+[data-theme="stripe-grid"] .send-btn:disabled {
+  background: #b0b8c8;
+}
+[data-theme="stripe-grid"] .new-conv-btn,
+[data-theme="stripe-grid"] .nav-item.active {
+  background: rgba(37,99,235,0.08);
+  border-color: rgba(37,99,235,0.2);
+  color: #2563eb;
+  border-radius: 4px;
+}
+[data-theme="stripe-grid"] .main {
+  background: #f5f0e0;
+}
+[data-theme="stripe-grid"] .messages-wrapper::before {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px, transparent 23px,
+      rgba(100,140,200,0.12) 23px, rgba(100,140,200,0.12) 24px
+    );
+  animation: none;
+}
+[data-theme="stripe-grid"] .messages-wrapper {
+  border-left: 3px solid rgba(220,60,60,0.2);
+  margin-left: 8px;
+}
+[data-theme="stripe-grid"] .sd-status-dot.online {
+  background: var(--accent-green);
+  box-shadow: 0 0 6px rgba(22,163,74,0.4);
+}
+[data-theme="stripe-grid"] .modal-content {
+  background: #faf6ea;
+  border-color: rgba(0,0,0,0.1);
+  color: #2c2c2c;
+  border-radius: 6px;
+}
+[data-theme="stripe-grid"] .icon-btn {
+  color: #555;
+}
+[data-theme="stripe-grid"] .icon-btn:hover {
+  background: rgba(37,99,235,0.08);
+}
+[data-theme="stripe-grid"] .conv-item {
+  color: #2c2c2c;
+  border-radius: 4px;
+}
+[data-theme="stripe-grid"] .conv-item:hover,
+[data-theme="stripe-grid"] .conv-item.active {
+  background: rgba(37,99,235,0.06);
+}
+[data-theme="stripe-grid"] .input-hint {
+  color: #999;
+}
+[data-theme="stripe-grid"] .welcome-message h2,
+[data-theme="stripe-grid"] .welcome-message p {
+  color: #2c2c2c;
+}
+[data-theme="stripe-grid"] .typing-text {
+  color: #555;
+}

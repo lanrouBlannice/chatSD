@@ -1,0 +1,105 @@
+/* === openclaw-chatSD v3 — Animations === */
+
+/* ── Message enter ── */
+@keyframes msg-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Message exit ── */
+@keyframes msg-out {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(-20px); }
+}
+
+/* ── Stream cursor blink ── */
+@keyframes stream-cursor-blink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+/* ── Image skeleton pulse ── */
+@keyframes image-skeleton-pulse {
+  0%, 100% { opacity: 0.4; }
+  50%      { opacity: 0.7; }
+}
+
+/* ── Image progress bar ── */
+@keyframes image-progress {
+  0%   { width: 0%; }
+  20%  { width: 30%; }
+  60%  { width: 70%; }
+  90%  { width: 90%; }
+  100% { width: 95%; }
+}
+
+/* ── Image fade in ── */
+@keyframes image-fade-in {
+  from { opacity: 0; transform: scale(0.98); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ── SD card appear ── */
+@keyframes sd-card-appear {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Typing indicator bounce ── */
+@keyframes typing-bounce {
+  0%, 60%, 100% { transform: translateY(0); }
+  30%           { transform: translateY(-4px); }
+}
+
+/* ── SD status dot pulse ── */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+/* ── Preview image shimmer ── */
+@keyframes shimmer {
+  0%, 100% { opacity: 0.4; }
+  50%      { opacity: 0.7; }
+}
+
+/* ── Generic fade in ── */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Background gradient shift ── */
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ── Liquid glass flow (for liquid-glass theme) ── */
+@keyframes liquid-flow {
+  0%   { box-shadow: -2px 0 8px rgba(34,211,238,0.04), 2px 0 8px rgba(129,140,248,0.04), 0 4px 20px rgba(0,0,0,0.2); }
+  33%  { box-shadow: -3px 1px 10px rgba(34,211,238,0.06), 3px -1px 10px rgba(129,140,248,0.06), 0 4px 20px rgba(0,0,0,0.2); }
+  66%  { box-shadow: -1px -1px 8px rgba(129,140,248,0.05), 1px 1px 8px rgba(34,211,238,0.05), 0 4px 20px rgba(0,0,0,0.2); }
+  100% { box-shadow: -2px 0 8px rgba(34,211,238,0.04), 2px 0 8px rgba(129,140,248,0.04), 0 4px 20px rgba(0,0,0,0.2); }
+}
+
+/* ── Liquid glass message bounce-in (弹性消息进入) ── */
+@keyframes liquid-msg-in {
+  0%   { opacity: 0; transform: translateY(20px) scale(0.92); }
+  50%  { opacity: 1; transform: translateY(-4px) scale(1.02); }
+  70%  { transform: translateY(2px) scale(0.99); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ── Respect reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
